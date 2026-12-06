@@ -50,14 +50,14 @@ export function ProjectPlate({
         {project.plate === "graph" && <GraphPlate />}
         {project.plate === "seats" && <SeatsPlate />}
       </svg>
-      <span aria-hidden className="caption absolute left-5 top-5 text-paper/55">
+      <span aria-hidden className="caption absolute left-5 top-5 text-paper/80">
         {index !== undefined && <span className="mr-2" style={{ color: ink }}>Fig. {String(index + 1).padStart(2, "0")}</span>}
         {top}
       </span>
-      <span aria-hidden className="caption absolute bottom-5 left-5 text-paper/55">
+      <span aria-hidden className="caption absolute bottom-5 left-5 text-paper/80">
         {bottom}
       </span>
-      <span aria-hidden className="caption absolute bottom-5 right-5 text-paper/40">
+      <span aria-hidden className="caption absolute bottom-5 right-5 text-paper/70">
         Illustrative
       </span>
     </div>

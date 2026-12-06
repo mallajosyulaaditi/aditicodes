@@ -40,10 +40,10 @@ export function Stack() {
             Toolkit
           </h2>
           <Reveal className="col-span-4 md:col-span-5 md:col-start-8">
-            <p className="text-paper/80">
+            <p className="text-paper">
               What I’ve worked with, by where it gets used. The markers say how well I know each one, honestly, not as a score.
             </p>
-            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm text-paper/85">
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm text-paper">
               {LEVELS.map((l) => (
                 <li key={l} className="inline-flex items-center gap-2">
                   <LevelMark level={l} className="text-accent" />
@@ -74,7 +74,7 @@ export function Stack() {
                   onClick={() => setActive(g.id)}
                   onPointerEnter={(e) => e.pointerType === "mouse" && setActive(g.id)}
                   className={`group relative flex shrink-0 items-baseline gap-4 whitespace-nowrap rounded-full border px-4 py-2 text-left text-sm transition-colors duration-300 md:w-full md:rounded-none md:border-0 md:border-b md:border-line md:px-0 md:py-4 md:text-base ${
-                    on ? "border-paper bg-paper text-white md:bg-transparent md:text-paper" : "border-line-strong bg-white/40 text-paper/70 md:bg-transparent"
+                    on ? "border-paper bg-paper text-white md:bg-transparent md:text-paper" : "border-line-strong bg-white/40 text-paper/80 md:bg-transparent"
                   }`}
                 >
                   <span className={`caption hidden w-6 md:inline ${on ? "text-accent" : "text-muted"}`}>{String(i + 1).padStart(2, "0")}</span>
@@ -114,7 +114,7 @@ export function Stack() {
                     const items = group.skills.filter((s) => s.level === level);
                     return (
                       <div key={level}>
-                        <h3 className="caption flex items-center gap-2 border-b border-line pb-3 text-paper/70">
+                        <h3 className="caption flex items-center gap-2 border-b border-line pb-3 text-paper/80">
                           <LevelMark level={level} className="text-accent" />
                           {levelLabel[level]}
                         </h3>

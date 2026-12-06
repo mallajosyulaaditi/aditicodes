@@ -63,7 +63,7 @@ export function Hero() {
 
         <div className="mt-8 grid grid-cols-2 items-end gap-x-6 gap-y-7 border-t border-line pt-6 md:mt-10 md:grid-cols-3">
           <FadeUp delay={1.3} className="col-span-2 md:col-span-1">
-            <p className="caption mb-3 text-paper/60">
+            <p className="caption mb-3 text-paper/80">
               Computer Science <span aria-hidden>·</span> AI <span aria-hidden>·</span> Research
             </p>
             <p className="max-w-[36ch] text-[1.08rem] leading-[1.5] text-paper md:text-[1.15rem]">{site.positioning}</p>

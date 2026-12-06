@@ -23,7 +23,7 @@ export function Footer() {
               <a
                 href={l.href}
                 {...(/^https?:/.test(l.href) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="link-underline text-paper/75 transition-colors hover:text-paper"
+                className="link-underline text-paper transition-colors hover:text-paper"
               >
                 {l.label}
               </a>

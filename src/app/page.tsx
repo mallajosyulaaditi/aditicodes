@@ -55,7 +55,7 @@ export default function Home() {
           </Reveal>
 
           <div className="col-span-4 md:col-span-7 md:col-start-6">
-            <h2 id="about-title" className="caption text-paper/70">
+            <h2 id="about-title" className="caption text-paper/80">
               About
             </h2>
             <TextReveal
@@ -66,7 +66,7 @@ export default function Home() {
             <div className="mt-8 grid gap-5 md:mt-10">
               {about.paragraphs.map((p, i) => (
                 <Reveal key={i} delay={0.1 + i * 0.06}>
-                  <p className="measure text-[1.05rem] leading-[1.7] text-paper/85">{p}</p>
+                  <p className="measure text-[1.05rem] leading-[1.7] text-paper">{p}</p>
                 </Reveal>
               ))}
             </div>
@@ -94,7 +94,7 @@ export default function Home() {
             <h2 id="projects-title" className="display display-l col-span-4 md:col-span-7">
               Things I’ve built
             </h2>
-            <p className="col-span-4 text-paper/80 md:col-span-4 md:col-start-9">
+            <p className="col-span-4 text-paper md:col-span-4 md:col-start-9">
               Three projects across AI research, recommendation systems and full-stack engineering. Each one has its own case study.
             </p>
           </div>

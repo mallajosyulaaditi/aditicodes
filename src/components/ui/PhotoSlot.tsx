@@ -63,7 +63,7 @@ export function PhotoSlot({
       <span aria-hidden className="absolute inset-2.5 border border-white/70" />
       {children}
       {label && (
-        <span aria-hidden className="caption absolute bottom-5 left-5 text-paper/45">
+        <span aria-hidden className="caption absolute bottom-5 left-5 text-paper/70">
           {label}
         </span>
       )}

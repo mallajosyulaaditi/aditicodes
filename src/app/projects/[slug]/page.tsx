@@ -44,7 +44,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
           {String(idx + 1).padStart(2, "0")} — {project.discipline}
         </p>
         <TextReveal as="h1" immediate delay={0.4} text={project.title} className="display display-l mt-4 max-w-[16ch]" />
-        <p className="lede mt-8 max-w-[52ch] text-paper/80">{project.summary}</p>
+        <p className="lede mt-8 max-w-[52ch] text-paper">{project.summary}</p>
 
         <dl className="mt-14 grid grid-cols-2 gap-x-[var(--gutter)] gap-y-6 border-t border-line pt-6 text-sm md:grid-cols-5">
           <div>
@@ -88,13 +88,13 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
           The problem
         </h2>
         <Reveal className="col-span-4 mb-12 md:col-span-7 md:col-start-6 md:mb-0">
-          <p className="lede measure text-paper/85">{project.problem}</p>
+          <p className="lede measure text-paper">{project.problem}</p>
         </Reveal>
 
         <h2 className="display display-m col-span-4 md:col-span-4">My role</h2>
         <Reveal className="col-span-4 mb-12 md:col-span-7 md:col-start-6 md:mb-0">
           {project.role ? (
-            <p className="lede measure text-paper/85">{project.role}</p>
+            <p className="lede measure text-paper">{project.role}</p>
           ) : (
             // TODO: set `role` for this project in src/content/projects.ts
             <p className="text-muted">Role and contribution to be added.</p>
@@ -106,7 +106,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
           {project.approach.map((a, i) => (
             <Reveal as="li" key={i} delay={i * 0.04} className="grid grid-cols-[2.5rem_minmax(0,1fr)] border-b border-line py-6">
               <span className="caption pt-1 text-muted">{String(i + 1).padStart(2, "0")}</span>
-              <p className="text-paper/85">{a}</p>
+              <p className="text-paper">{a}</p>
             </Reveal>
           ))}
         </ol>
@@ -119,7 +119,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
         <h2 className="display display-m col-span-4 md:col-span-4">Built with</h2>
         <ul className="col-span-4 mb-12 grid grid-cols-2 content-start border-t border-line sm:grid-cols-3 md:col-span-7 md:col-start-6 md:mb-0">
           {project.stack.map((s) => (
-            <li key={s} className="border-b border-line py-3 text-[0.98rem] text-paper/90">
+            <li key={s} className="border-b border-line py-3 text-[0.98rem] text-paper">
               {s}
             </li>
           ))}
@@ -142,7 +142,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
             </h2>
             <ul className="col-span-4 space-y-4 md:col-span-7 md:col-start-6">
               {project.outcomes.map((o) => (
-                <li key={o} className="text-paper/85">{o}</li>
+                <li key={o} className="text-paper">{o}</li>
               ))}
             </ul>
           </>
@@ -172,7 +172,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
               {next.shortTitle ?? next.title}
             </span>
           </div>
-          <ArrowRight size={36} strokeWidth={1} className="shrink-0 text-paper/60 transition-[transform,color] duration-300 group-hover:translate-x-1 group-hover:text-accent" aria-hidden />
+          <ArrowRight size={36} strokeWidth={1} className="shrink-0 text-paper/80 transition-[transform,color] duration-300 group-hover:translate-x-1 group-hover:text-accent" aria-hidden />
         </div>
       </Link>
     </article>

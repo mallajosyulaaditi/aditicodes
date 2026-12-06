@@ -9,7 +9,7 @@ export default function NotFound() {
       <h1 className="display display-l mt-4 max-w-[14ch]">
         Out of <span className="italic">focus.</span>
       </h1>
-      <p className="mt-6 max-w-[44ch] text-paper/75">This page doesn’t exist, or it has moved.</p>
+      <p className="mt-6 max-w-[44ch] text-paper">This page doesn’t exist, or it has moved.</p>
       <Link href="/" className="press mt-10 inline-flex w-fit items-center gap-3 border border-line-strong px-6 py-4 transition-colors duration-300 hover:border-accent hover:text-accent">
         Return home
       </Link>

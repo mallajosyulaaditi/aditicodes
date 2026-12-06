@@ -118,7 +118,7 @@ export function Nav() {
                     href={item.href}
                     aria-current={on ? "location" : undefined}
                     className={`relative block rounded-full px-4 py-1.5 transition-colors duration-200 ${
-                      on ? "text-white" : "text-paper/75 hover:text-paper"
+                      on ? "text-white" : "text-paper hover:text-paper"
                     }`}
                   >
                     {item.label}

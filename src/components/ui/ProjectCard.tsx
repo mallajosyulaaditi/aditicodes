@@ -40,8 +40,8 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         <h3 className="display mt-6 text-[2.1rem] leading-[1.02] md:text-[clamp(2.2rem,3.1vw,3.2rem)]">
           {project.shortTitle ?? project.title}
         </h3>
-        <p className="mt-4 max-w-[46ch] text-[1rem] leading-[1.6] text-paper/80">{project.summary}</p>
-        <p className="caption mt-5 text-paper/60">{project.stack.slice(0, 4).join("  /  ")}</p>
+        <p className="mt-4 max-w-[46ch] text-[1rem] leading-[1.6] text-paper">{project.summary}</p>
+        <p className="caption mt-5 text-paper/80">{project.stack.slice(0, 4).join("  /  ")}</p>
         <span className="mt-7 inline-flex items-center gap-2 text-[0.95rem] text-paper">
           <span className="link-underline">Read the case study</span>
           <ArrowUpRight

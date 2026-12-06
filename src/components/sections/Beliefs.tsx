@@ -100,7 +100,7 @@ function Title({ t }: { t: MV }) {
         </span>
       ))}
       <motion.span
-        className="caption mt-10 text-paper/55"
+        className="caption mt-10 text-paper/80"
         initial={reduced ? false : { opacity: 0 }}
         animate={seen || reduced ? { opacity: 1 } : undefined}
         transition={{ delay: 1, duration: 0.8 }}
@@ -194,7 +194,7 @@ function Curiosity({ t, mx, my }: SceneProps) {
   return (
     <div className="absolute inset-0">
       {/* unexpected placement: the setup runs up the left edge */}
-      <p className="display absolute bottom-[14%] left-[4.5vw] origin-bottom-left -rotate-90 whitespace-nowrap text-[clamp(1.2rem,2.6vw,2.6rem)] text-paper/80">
+      <p className="display absolute bottom-[14%] left-[4.5vw] origin-bottom-left -rotate-90 whitespace-nowrap text-[clamp(1.2rem,2.6vw,2.6rem)] text-paper">
         Good engineering requires
       </p>
 
@@ -255,7 +255,7 @@ function Coexist({ t }: SceneProps) {
       </motion.span>
       <motion.p style={{ y: tailY }} className="absolute bottom-[13%] left-[6vw] max-w-[22ch]">
         <span className="display block text-[clamp(1.8rem,4.2vw,4.4rem)] leading-none">should coexist.</span>
-        <span className="caption mt-4 hidden text-paper/55 md:block">Hover a word to let them trade places</span>
+        <span className="caption mt-4 hidden text-paper/80 md:block">Hover a word to let them trade places</span>
       </motion.p>
     </div>
   );
@@ -438,7 +438,7 @@ export function Beliefs() {
           <NeverStop t={t4} mx={mx} my={my} />
         </Scene>
 
-        <motion.span className="caption absolute bottom-6 left-[var(--gutter)] text-paper/50 md:bottom-8">{counter}</motion.span>
+        <motion.span className="caption absolute bottom-6 left-[var(--gutter)] text-paper/80 md:bottom-8">{counter}</motion.span>
       </div>
     </section>
   );

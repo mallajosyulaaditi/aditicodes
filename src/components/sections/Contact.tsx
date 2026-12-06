@@ -65,7 +65,7 @@ export function Contact() {
               <button
                 type="button"
                 onClick={copy}
-                className="press inline-flex h-10 items-center gap-2 rounded-full border border-line-strong bg-white/40 px-4 text-sm text-paper/85 transition-colors duration-200 hover:border-paper hover:text-paper"
+                className="press inline-flex h-10 items-center gap-2 rounded-full border border-line-strong bg-white/40 px-4 text-sm text-paper transition-colors duration-200 hover:border-paper hover:text-paper"
                 aria-live="polite"
               >
                 {copied ? <Check size={14} strokeWidth={1.75} className="text-accent" aria-hidden /> : <Copy size={14} strokeWidth={1.5} aria-hidden />}
