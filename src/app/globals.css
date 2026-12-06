@@ -30,7 +30,7 @@
 :root {
   --gutter: 1.25rem;
   --section-y: clamp(6rem, 14vh, 11rem);
-  color-scheme: only light;
+  color-scheme: light dark;
 }
 @media (min-width: 48rem) {
   :root {
@@ -452,12 +452,13 @@ html.has-custom-cursor textarea {
   }
 }
 
-/* The site is light-only. Phone browsers in dark mode (Samsung Internet, Chrome's auto-dark) otherwise
-   recolour the dark text to light while the pastel canvas stays pale, leaving text unreadable.
-   Declaring an explicit dark-scheme style tells them the page handles dark mode itself. */
+/* The site is light-only, but it declares dark support on purpose. Phone browsers in dark mode
+   (Samsung Internet ignores "only light") otherwise recolour the dark text to light while the pastel
+   canvas stays pale. A page that claims dark support is left alone, and every colour here is explicit,
+   so the light design still renders. */
 @media (prefers-color-scheme: dark) {
   :root {
-    color-scheme: only light;
+    color-scheme: light dark;
   }
   html {
     background-color: #fbf8f4;
