@@ -8,7 +8,7 @@ export const site = {
   name: "Aditi Mallajosyula",
   firstName: "Aditi",
   lastName: "Mallajosyula",
-  url: "https://aditi-mallajosyula.vercel.app", // TODO: replace with your real domain once deployed
+  url: "https://aditicodes-ashy.vercel.app", // change if you add a custom domain
   location: "Hyderabad, India",
   timezone: "Asia/Kolkata",
   coordinates: "17.385° N, 78.487° E",
